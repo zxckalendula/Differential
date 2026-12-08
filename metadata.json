@@ -1,0 +1,6 @@
+{
+  "name": "Дифференциал — тренажёр к опросу",
+  "description": "Экспресс-подготовка к опросу по производным: интервальный блиц, cloze-закрытие формул, дворец памяти и симулятор 20 вопросов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
